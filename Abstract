@@ -1,8 +1,27 @@
-Earthquakes pose significant risks to patients dependent on critical medical equipment, particularly those undergoing haemodialysis, as seismic events can lead to equipment damage, interruption of treatment, and life-threatening scenarios for vulnerable populations. Addressing this urgent challenge, the Smart India Hackathon 2025 project "Earthquake Stabilized Dialysis System for Patient Safety during Seismic Events", developed by Team Seismic, introduces "Sthir-Rakshak"—an advanced, integrated solution designed specifically for the disaster management theme with a hardware-centric approach.
-The project identifies three core challenges in seismic zones: preventing equipment damage, ensuring uninterrupted dialysis, and maximizing patient safety during and after earthquakes. Conventional dialysis machinery is sensitive to minor vibrations; under seismic shaking, the risk of tipping, mechanical failure, or system interruption escalates dramatically. To address these issues, Sthir-Rakshak implements a dual-layered technical strategy: advanced mechanical base isolation using lead rubber bearings (LRB) and an intelligent monitoring and response system leveraging sensors and IoT platforms.
-The core mechanical solution utilizes LRBs, which are proven in civil engineering for their superior hysteretic damping, high shock absorption, and ability to isolate equipment from destructive ground motions. LRBs engineered for Sthir-Rakshak demonstrate a damping coefficient exceeding 15 (compared to conventional rubber bearings at 5), making them capable of resisting even severe earthquake intensity (Zone VIII) with significant reduction in vibrational transmission. The multi-layered lead-rubber cores are optimized for a temperature range of –25°C to 60°C and for weights typical of dialysis setups, ensuring reliability in diverse healthcare environments.
-Complementing the mechanical isolation, Sthir-Rakshak incorporates a real-time electronics and monitoring system. This system includes multi-axis accelerometers (e.g., MPU6050) integrated with ESP32 microcontrollers, enabling continuous vibration surveillance and rapid detection of seismic events. The sensor data is analyzed onboard, with auto-triggered wireless alerts and visual dashboards for healthcare staff. The smart system is further designed with peer-to-peer IoT protocols, enhancing seamless and immediate communication across multiple dialysis units within a facility.
-The anticipated impact of Sthir-Rakshak is substantial: by physically and digitally safeguarding dialysis equipment, it ensures continuity of life-supporting treatments during earthquakes, minimizes the likelihood of equipment failure, and reduces long-term operational costs due to decreased damage and wear. Field research and simulation data indicate that facilities equipped with Sthir-Rakshak are significantly less likely to experience treatment interruptions during all seismic intensity levels—a conclusion also supported by international research from Japan’s earthquake experience, cited in the project study.
-Further, a detailed assessment showed strong economic feasibility with rapid ROI (less than 2 years in high risk zones), and broad scalability for widespread deployment in hospitals across India’s high seismic risk regions. Sthir-Rakshak illustrates a model aligned with Industry 4.0 principles: merging advanced mechanical design and smart electronic monitoring to deliver resilience, operational excellence, and patient protection in disaster-prone environments.
+Risks of Earthquakes:
 
+Earthquakes pose significant risks to patients relying on critical medical equipment like haemodialysis machines.
+Seismic events can result in equipment damage, treatment interruptions, and jeopardize patient safety.
+Core Challenges in Seismic Zones:
 
+Preventing equipment damage.
+Ensuring uninterrupted dialysis treatment.
+Maximizing patient safety during and after earthquakes.
+Mechanical Solution:
+
+The system employs Lead Rubber Bearings (LRBs) for:
+Superior hysteretic damping.
+High shock absorption capabilities.
+Isolation of equipment from destructive ground motion.
+Electronics and Real-Time Monitoring:
+
+Integration of multi-axis accelerometers (e.g., MPU6050).
+Use of ESP32 microcontroller for real-time seismic monitoring and response.
+Anticipated Impact of Sthir-Rakshak:
+
+Enhanced protection for dialysis equipment, ensuring the continuity of life-supporting treatments during earthquakes.
+Significant reduction in patient risk by addressing equipment vulnerabilities.
+Economic Feasibility:
+
+Demonstrated rapid Return on Investment (ROI) in less than two years for high-risk seismic zones.
+Designed for scalability, with broad deployment potential across hospitals in India.
