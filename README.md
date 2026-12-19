@@ -1,87 +1,75 @@
 # Sthir-Rakshak
-### Seismic stabilization concept for dialysis equipment
+### A seismic-stabilization concept for haemodialysis equipment
 
-Sthir-Rakshak is a mechanical engineering project focused on improving the seismic resilience of dialysis equipment. The concept combines a **base-isolation approach using lead-rubber bearings** with **sensor-based monitoring and wireless alerts**.
+**Team:** Team Seismic  
+**Competition:** Smart India Hackathon 2025  
+**Problem statement:** SIH25084 — Earthquake-stabilised dialysis system for patient safety during seismic events  
+**Team ID shown in final submission deck:** 58696  
+**Project area:** Mechanical design, vibration isolation, sensing and embedded monitoring  
+**Documentation status:** Proposal, CAD and presentation artefacts are available. The supplied files do not establish completed prototype validation or quantified test performance.
 
-The project explores how mechanical isolation and monitoring can help reduce the risk of equipment disruption during seismic events. Performance claims should be supported by calculations, simulation, or test data as these become available.
+Sthir-Rakshak is a team-developed concept for reducing earthquake-related risks to haemodialysis equipment. The proposal combines a passive mechanical isolation platform with a sensor-and-alert system. Its stated aim is to reduce equipment motion and damage risk and help hospital staff respond to seismic events.
 
-> **Project status:** Update this field with the current status (concept / design / analysis / prototype / testing / completed).
->
-> **Documentation status:** Initial repository structure. Technical files, assumptions, calculations, and validation evidence are to be added.
+> **Evidence note:** Figures in the original proposal and pitch materials are recorded as proposal claims, not verified product performance. Refer to [Claims and validation register](docs/claims-and-validation.md) before quoting numerical performance or readiness claims.
 
-## 1. Problem statement
+## System concept
 
-Dialysis equipment is critical hospital infrastructure. During an earthquake, excessive floor motion can cause equipment movement, mechanical damage, or interruption of treatment. This project investigates a stabilization platform intended to improve equipment resilience.
+The supplied proposal materials describe three main elements:
 
-## 2. Proposed engineering approach
+1. **Lead-rubber bearing (LRB) isolation:** a layered rubber-and-steel bearing with a lead core, intended to provide vertical support and dissipate energy through hysteretic behaviour.
+2. **Ball-bearing linear-guide concept:** described in the presentations as a Smart Linear Motion System (SLMS) / linear-guide rail arrangement, intended to accommodate controlled horizontal movement and respond to smaller motions or aftershocks.
+3. **Monitoring and alerts:** an MPU6050 accelerometer/gyroscope connected to an ESP32 sensor node. The presentation describes I²C sensor communication and ESP-NOW wireless messaging to a nurse-station node, with visual/audible indication and an OLED-style dashboard.
 
-The concept has two complementary elements:
+The presentations also show a supporting frame, battery supply and proposed analysis/test workflow. The exact degree-of-freedom arrangement, travel limits, restoring mechanism, control logic and final bill of materials still need to be documented against the CAD and hardware.
 
-1. **Mechanical isolation:** a platform using lead-rubber-bearing base isolation to modify how ground motion is transmitted to the supported equipment.
-2. **Monitoring and alerts:** sensor-based monitoring intended to detect relevant motion or system conditions and communicate alerts wirelessly.
+## Engineering workflow described in the proposal
 
-The final implementation details, sensor selection, bearing properties, control logic, and alert architecture should be documented with the actual design data.
+The presentation outlines the following development sequence:
 
-## 3. Engineering workflow
+1. Establish the equipment mass, vibration sensitivity, design loads and applicable seismic requirements.
+2. Develop the isolation platform and mechanical arrangement in CAD.
+3. Perform FEA and modal analysis for structural response and vibration behaviour.
+4. Fabricate a prototype incorporating the bearing, frame and damping elements.
+5. Test on a shake table and optimise the design.
 
-The repository is organized to record the work from requirements through validation:
+The files supplied so far include CAD artefacts in IGES, SolidWorks assembly and Fusion 360 archive formats. They do **not** include a complete FEA model/result set, modal-analysis report, shake-table dataset, calibrated sensor logs or a validation report.
 
-1. Define equipment constraints, operating requirements, and design loads.
-2. Establish the seismic design basis and modeling assumptions.
-3. Develop the platform and isolation-system geometry.
-4. Perform analytical calculations and/or numerical simulation.
-5. Document sensor placement, data acquisition, and alert logic.
-6. Validate the design using appropriate calculations, simulation, and/or physical tests.
-7. Record limitations, safety considerations, and future improvements.
+## Repository contents
 
-## 4. Repository structure
+| Path | Contents |
+|---|---|
+| `docs/technical-overview.md` | Problem, concept and proposed workflow |
+| `docs/design-architecture.md` | Mechanical and electronics architecture |
+| `docs/claims-and-validation.md` | Proposal claims, inconsistencies and evidence required |
+| `docs/research-background.md` | Literature context and source references |
+| `docs/source-materials.md` | Uploaded-file inventory and publication guidance |
+| `design/native-cad/` | Native and neutral CAD assets (upload the supplied files here) |
+| `presentations/` | SIH proposal presentation files (upload approved versions here) |
+| `media/` | Project renders, figures and approved photographs |
+| `test-data/` | Future test procedures and publishable measured data |
 
-```text
-Sthir-Rakshak/
-├── README.md
-├── docs/           # Reports, requirements, design notes
-├── design/         # CAD exports, drawings, assembly documentation
-├── analysis/       # Hand calculations, analytical and simulation work
-├── media/          # Project photographs, diagrams, presentation figures
-├── test-data/      # Approved experimental data and test procedures
-└── references/     # Papers, standards, and source bibliography
-```
+## CAD artefacts supplied
 
-See the README inside each folder for what belongs there.
+The initial source package contains:
 
-## 5. Project media
+- `Sthir-Rakshak v1.iges` — neutral CAD exchange file; the IGES header identifies millimetres as the model unit.
+- `Sthir-Rakshak v1.SLDASM` — SolidWorks assembly file. Confirm that all referenced part files are available before treating the assembly as a fully portable model.
+- `Sthir-Rakshak v2.f3z` — Fusion 360 archive containing multiple F3D design documents.
 
-A project video is available here:
+These source files are not yet committed to this repository. See the file-inventory guide for the intended upload locations.
 
-[Watch the Sthir-Rakshak project video](https://youtu.be/nl6JSiWzgoY)
+## Current evidence boundary
 
-Add original photographs, labeled diagrams, and figure captions to `media/` when ready. Do not upload material that is restricted by a competition, institution, team, or sponsor.
+The present archive supports describing the **problem, proposed architecture, CAD artefacts and planned workflow**. It does not yet support claims that the system has passed FEA, modal analysis, shake-table testing, medical-device safety review or hospital deployment. Any future performance statement should include its test/simulation method, input conditions, units, raw or processed data and limitations.
 
-## 6. Technical documentation to add
+## Literature and context
 
-- [ ] Design requirements and constraints
-- [ ] Concept sketches and system architecture
-- [ ] CAD assembly and manufacturing drawings
-- [ ] Bearing selection rationale and relevant properties
-- [ ] Seismic design basis and assumptions
-- [ ] Analytical calculations and simulation methodology
-- [ ] Sensor, electronics, and alert-system documentation
-- [ ] Test procedure, measured data, and validation
-- [ ] Results, limitations, and future work
-- [ ] References and acknowledgements
+The research material supplied with the project provides background on dialysis-service vulnerability during disasters, hospital seismic resilience and building-level base-isolation case studies. These sources are summarised with bibliographic details in [Research background](docs/research-background.md). They provide context; they do not independently validate this equipment-level design.
 
-## 7. Results and validation
+## Team and attribution
 
-No quantitative performance figures are claimed in this initial README. Add measured or simulated results only when the source data, units, boundary conditions, and method are documented. Clearly distinguish calculated, simulated, and experimentally measured values.
+This is a team project developed under the name **Team Seismic**. Add individual names, roles and contributions only after confirming the exact contribution record and obtaining permission from team members.
 
-## 8. Team and contribution
+## Publication and safety
 
-Add the names, affiliations, roles, and contributions of team members here, with their permission. Describe your own contribution precisely and do not imply sole authorship of team work.
-
-## 9. References
-
-Add full bibliographic details for papers, codes, standards, and manufacturer data used in the design. Confirm that the sources are suitable for public distribution.
-
----
-
-*This repository is a technical record of the project. It should be updated as verified design data, analysis, and test evidence become available.*
+Do not upload university nomination sheets, personal phone numbers, private email addresses, unpublished institutional material or third-party copyrighted papers. Keep source files that are not cleared for public distribution outside this public repository. This concept is not a certified medical device or a substitute for hospital emergency procedures.
