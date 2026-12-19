@@ -1,11 +1,11 @@
 # Project documentation
 
-Store approved, public-facing project documents here.
+This directory contains the engineering narrative and evidence register for Sthir-Rakshak.
 
-Suggested files:
-- `project-overview.pdf` — concise project report or executive summary
-- `design-requirements.md` — requirements, constraints, and acceptance criteria
-- `design-methodology.md` — engineering workflow and design decisions
-- `meeting-notes.md` — only notes approved for public release
+- [Technical overview](technical-overview.md) — problem, proposed solution and development workflow.
+- [Design architecture](design-architecture.md) — mechanical and electronic subsystems and the proposed signal flow.
+- [Claims and validation register](claims-and-validation.md) — numerical claims in proposal materials and the evidence required to substantiate them.
+- [Research background](research-background.md) — literature context and bibliographic links.
+- [Source materials](source-materials.md) — source-file inventory and publication guidance.
 
-For each document, include its date, version, author/contributor, and status. Remove confidential personal or institutional information before publishing.
+Keep proposal assumptions, analytical predictions, simulation outputs and measured test results clearly separated. Update the validation register whenever new evidence is added.
