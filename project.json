@@ -1,0 +1,37 @@
+{
+  "slug": "sthir-rakshak",
+  "title": "Sthir-Rakshak",
+  "subtitle": "Seismic-stabilization concept for haemodialysis equipment",
+  "year": 2025,
+  "project_type": "Team engineering project",
+  "team": "Team Seismic",
+  "competition": "Smart India Hackathon 2025",
+  "problem_statement_id": "SIH25084",
+  "team_id": "58696",
+  "disciplines": [
+    "Mechanical Design",
+    "Vibration Isolation",
+    "Mechatronics",
+    "Healthcare Engineering",
+    "Disaster Resilience"
+  ],
+  "tags": [
+    "Lead-rubber bearing",
+    "Linear guide rail",
+    "ESP32",
+    "MPU6050",
+    "ESP-NOW",
+    "Seismic resilience"
+  ],
+  "status": "CAD and proposal documentation available; validation status not established by supplied files",
+  "public_repository": "https://github.com/asteroidDash/Sthir-Rakshak",
+  "featured_image": null,
+  "evidence": {
+    "cad_files_supplied": true,
+    "fea_results_supplied": false,
+    "modal_results_supplied": false,
+    "shake_table_data_supplied": false,
+    "sensor_firmware_supplied": false,
+    "calibration_data_supplied": false
+  }
+}
